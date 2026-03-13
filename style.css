@@ -1,0 +1,59 @@
+body{
+font-family: Arial;
+background:#f4f4f4;
+text-align:center;
+}
+
+h1{
+background:#333;
+color:white;
+padding:15px;
+}
+
+.container{
+width:60%;
+margin:auto;
+background:white;
+padding:20px;
+box-shadow:0 0 10px gray;
+}
+
+input{
+padding:10px;
+margin:10px;
+width:200px;
+}
+
+button{
+padding:10px 20px;
+background:green;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+button:hover{
+background:darkgreen;
+}
+table{
+width:100%;
+margin-top:20px;
+border-collapse:collapse;
+}
+
+th,td{
+border:1px solid #ddd;
+padding:10px;
+}
+
+th{
+background:#333;
+color:white;
+}
+
+.delete{
+background:red;
+padding:5px 10px;
+color:white;
+border:none;
+}
